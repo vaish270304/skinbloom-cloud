@@ -1,0 +1,68 @@
+{
+  "concern": "acne",
+  "classes": [
+    "grade_0",
+    "grade_1",
+    "grade_2",
+    "grade_3"
+  ],
+  "sample_counts": {
+    "train": {
+      "grade_0": 325,
+      "grade_1": 396,
+      "grade_2": 113,
+      "grade_3": 83
+    },
+    "val": {
+      "grade_0": 72,
+      "grade_1": 87,
+      "grade_2": 25,
+      "grade_3": 18
+    },
+    "test": {
+      "grade_0": 101,
+      "grade_1": 119,
+      "grade_2": 35,
+      "grade_3": 25
+    }
+  },
+  "validation_best_macro_f1": 0.6469496016503059,
+  "test": {
+    "samples": 280,
+    "accuracy": 0.6071428571428571,
+    "macro_f1": 0.6039382404869384,
+    "class_f1": {
+      "grade_0": 0.6417112299465241,
+      "grade_1": 0.6184738955823293,
+      "grade_2": 0.38961038961038963,
+      "grade_3": 0.7659574468085107
+    },
+    "confusion_matrix": [
+      [
+        60,
+        35,
+        5,
+        1
+      ],
+      [
+        26,
+        77,
+        16,
+        0
+      ],
+      [
+        0,
+        17,
+        15,
+        3
+      ],
+      [
+        0,
+        1,
+        6,
+        18
+      ]
+    ]
+  },
+  "caution": "Dataset-specific image classification. No medical diagnosis or skin-tone fairness claim."
+}

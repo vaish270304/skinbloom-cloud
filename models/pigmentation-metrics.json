@@ -1,0 +1,42 @@
+{
+  "concern": "pigmentation",
+  "classes": [
+    "negative",
+    "positive"
+  ],
+  "sample_counts": {
+    "train": {
+      "negative": 67,
+      "positive": 456
+    },
+    "val": {
+      "negative": 19,
+      "positive": 135
+    },
+    "test": {
+      "negative": 9,
+      "positive": 73
+    }
+  },
+  "validation_best_macro_f1": 0.9099415204678363,
+  "test": {
+    "samples": 82,
+    "accuracy": 0.9390243902439024,
+    "macro_f1": 0.8634698634698635,
+    "class_f1": {
+      "negative": 0.761904761904762,
+      "positive": 0.9650349650349651
+    },
+    "confusion_matrix": [
+      [
+        8,
+        1
+      ],
+      [
+        4,
+        69
+      ]
+    ]
+  },
+  "caution": "Dataset-specific image classification. No medical diagnosis or skin-tone fairness claim."
+}
